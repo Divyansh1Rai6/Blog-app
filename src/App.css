@@ -1,0 +1,16 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.ProseMirror {
+  border: none;
+  outline: none;
+  box-shadow: none;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+.ProseMirror:focus {
+  border: none;
+  outline: none;
+  box-shadow: none;
+}
